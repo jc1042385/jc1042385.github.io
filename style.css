@@ -1,0 +1,27 @@
+nav ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+}
+
+a:visited {
+    color: white;
+    background-color: darkslategray;
+}
+
+@media screen and (min-width: 600px) {
+    nav ul {
+        flex-direction: row;
+    }
+
+    nav ul li {
+        margin: 6px 60px 6px 0px;
+    }
+
+    nav {
+        position: fixed;
+        top: 10px;
+        left: 25%;
+        background-color: rgba(230, 230, 230, .85);
+    }
+}
