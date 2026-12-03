@@ -31,7 +31,7 @@ body {
         position: fixed;
         top: 10px;
         left: 50%;
-        background-color: #e6e6e6d9;
+        background-color: rgba(230, 230, 230, 0.85);
         width: 49%;
     }
 
@@ -40,7 +40,10 @@ body {
         gap: 15px;
     }
 
-
+    #side-section {
+        border: 2px solid black;
+        padding: 5px;
+    }
 }
 
 /* Computer */
@@ -48,5 +51,14 @@ body {
     #second-container {
         flex-direction: row;
         gap: 15px;
+    }
+
+    #side-section {
+        border: 0px;
+    }
+
+    .seperator {
+        background-color: black;
+        border: 2px solid black;
     }
 }
