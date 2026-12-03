@@ -13,6 +13,12 @@ body {
     flex-direction: column;
 }
 
+#second-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
 /* Tablet */
 @media screen and (min-width: 600px) {
     nav ul {
@@ -30,12 +36,17 @@ body {
     }
 
     #main-container {
-    flex-direction: row;
-    gap: 15px;
+        flex-direction: row;
+        gap: 15px;
     }
+
+
 }
 
 /* Computer */
 @media screen and (min-width: 900px) {
-
+    #second-container {
+        flex-direction: row;
+        gap: 15px;
+    }
 }
