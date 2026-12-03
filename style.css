@@ -4,24 +4,38 @@ nav ul {
     flex-direction: column;
 }
 
-a:visited {
-    color: white;
-    background-color: darkslategray;
+body {
+    padding: 2px 20px;
 }
 
+#main-container {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Tablet */
 @media screen and (min-width: 600px) {
     nav ul {
         flex-direction: row;
-    }
-
-    nav ul li {
-        margin: 6px 60px 6px 0px;
+        justify-content: space-around;
+        padding-inline-start: 0;
     }
 
     nav {
         position: fixed;
         top: 10px;
-        left: 25%;
-        background-color: rgba(230, 230, 230, .85);
+        left: 50%;
+        background-color: #e6e6e6d9;
+        width: 49%;
     }
+
+    #main-container {
+    flex-direction: row;
+    gap: 15px;
+    }
+}
+
+/* Computer */
+@media screen and (min-width: 900px) {
+
 }
