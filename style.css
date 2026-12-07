@@ -4,6 +4,10 @@ nav ul {
     flex-direction: column;
 }
 
+nav ul li {
+    
+}padding-top: 3px;
+
 body {
     padding: 2px 20px;
 }

@@ -2,4 +2,4 @@
 **Project Description:** Final project for my Web Development class. A responsive resume site built using HTML and CSS.
 **Live Site:** https://github.com/jc1042385/FINAL.git
 
-![No screenshot of the site, still in production](#)
+![Early version of the website, not sure if this is the final version yet](images/screenshot.png)
