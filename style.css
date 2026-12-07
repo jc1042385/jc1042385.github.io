@@ -5,8 +5,9 @@ nav ul {
 }
 
 nav ul li {
-    
-}padding-top: 3px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
 
 body {
     padding: 2px 20px;
