@@ -1,0 +1,84 @@
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 30%;
+    max-width: 400px;
+    min-width: 100px;
+}
+
+p {
+    text-align: center;
+}
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 50px;
+    right: 50px;
+    background-color: antiquewhite;
+    width: 30%
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li {
+    padding: 10px;
+    border-bottom: 1px solid #555;
+    text-align: left;
+}
+
+/* Floats images */
+/* Changes images to stop aligning to center */
+@media screen and (min-width: 579px) {
+
+    .float-left {
+        float: left;
+    }
+
+    .float-right {
+        float: right;
+    }
+
+    .float-clear {
+        clear: both;
+    }
+
+    img {
+        display: inline;
+    }
+}
+
+/* Changes paragraph text align */
+/* Changes image size*/
+@media screen and (min-width: 720px) {
+
+    .left {
+        text-align: left;
+    }
+
+    .right {
+        text-align: right;
+    }
+
+    img {
+        width: 45%;
+    }
+}
+
+/* Makes image margin 10px */
+/* Displays popup */
+@media screen and (min-width: 992px) {
+
+    img {
+        margin: 20px;
+    }
+
+    .popup {
+        display: block;
+    }
+}

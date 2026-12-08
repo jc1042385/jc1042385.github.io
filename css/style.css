@@ -1,23 +1,28 @@
+/* Navigation Flexbox */
 nav ul {
     list-style-type: none;
     display: flex;
     flex-direction: column;
 }
 
+/* Navigation List Items Spacing */
 nav ul li {
     padding-top: 3px;
     padding-bottom: 3px;
 }
 
+/* Body Spacinf For The Edges */
 body {
     padding: 2px 20px;
 }
 
+/* Big Container Holding Everything */
 #main-container {
     display: flex;
     flex-direction: column;
 }
 
+/* Smaller Container Holding 2/3 Containers */
 #second-container {
     display: flex;
     flex-direction: column;
@@ -26,12 +31,14 @@ body {
 
 /* Tablet */
 @media screen and (min-width: 600px) {
+    /* NAvigation Flexbox */
     nav ul {
         flex-direction: row;
         justify-content: space-around;
         padding-inline-start: 0;
     }
 
+    /* Navigation Background / Positioning */
     nav {
         position: fixed;
         top: 10px;
@@ -40,11 +47,13 @@ body {
         width: 49%;
     }
 
+    /* Moves The Second and Lone Container Side By Side */
     #main-container {
         flex-direction: row;
         gap: 15px;
     }
 
+    /* Sepearates The Smaller Container From The Rest Of The Website */
     #side-section {
         border: 2px solid black;
         padding: 5px;
@@ -53,15 +62,18 @@ body {
 
 /* Computer */
 @media screen and (min-width: 900px) {
+    /* Moves The Container Inside Of The Second Container To Be Side-By-Side */
     #second-container {
         flex-direction: row;
         gap: 15px;
     }
 
+    /* Removes Side-Section Border */
     #side-section {
         border: 0px;
     }
 
+    /* Makes The Seperator Sections Visable, Visually Makes The Sections seperate */
     .seperator {
         background-color: black;
         border: 2px solid black;
