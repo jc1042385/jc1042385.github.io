@@ -5,15 +5,16 @@ nav ul {
     flex-direction: column;
 }
 
-/* Navigation List Items Spacing */
+/* Navigation's List Item Spacing */
 nav ul li {
     padding-top: 3px;
     padding-bottom: 3px;
 }
 
-/* Body Spacinf For The Edges */
+/* Body Spacing For The Edges, And Adds Some Background Color */
 body {
     padding: 2px 20px;
+    background-color: #ffe4c4;
 }
 
 /* Big Container Holding Everything */
@@ -22,7 +23,7 @@ body {
     flex-direction: column;
 }
 
-/* Smaller Container Holding 2/3 Containers */
+/* Smaller Container Holding Half Of The Containers */
 #second-container {
     display: flex;
     flex-direction: column;
@@ -43,34 +44,41 @@ body {
         position: fixed;
         top: 10px;
         left: 50%;
-        background-color: rgba(230, 230, 230, 0.85);
+        background-color: rgba(230, 230, 230, 0.75);
         width: 49%;
     }
 
-    /* Moves The Second and Lone Container Side By Side */
+    /* Moves The 2 Internal Containers Side-By-Side */
     #main-container {
         flex-direction: row;
         gap: 15px;
     }
 
-    /* Sepearates The Smaller Container From The Rest Of The Website */
+    /* Separates The Smaller Container From The Rest Of The Website, Also Changes The Background Color */
     #side-section {
         border: 2px solid black;
         padding: 5px;
+        background-color:antiquewhite;
     }
 }
 
 /* Computer */
 @media screen and (min-width: 900px) {
-    /* Moves The Container Inside Of The Second Container To Be Side-By-Side */
+    /* Moves The 2 Sections Inside Of The Second Container To Be Side-By-Side */
     #second-container {
         flex-direction: row;
         gap: 15px;
     }
 
-    /* Removes Side-Section Border */
+    /* Moves The 2 Internal Containers Back To Being On Top Of Each Other */
+    #main-container {
+        flex-direction: column;
+    }
+
+    /* Removes Side-Section Border And Background*/
     #side-section {
         border: 0px;
+        background-color: transparent;
     }
 
     /* Makes The Seperator Sections Visable, Visually Makes The Sections seperate */
